@@ -1,1 +1,1 @@
-neovim, ghostty, git
+
